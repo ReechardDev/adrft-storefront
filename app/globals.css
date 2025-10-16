@@ -1,0 +1,15 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-black:#0A0A0A; --brand-ivory:#F7F6F4; --brand-ash:#C9C9C9; --brand-gold:#D5B981;
+}
+html, body { @apply bg-white text-zinc-900 antialiased; }
+a { @apply hover:opacity-80 transition; }
+.btn { @apply inline-flex items-center justify-center rounded-2xl px-5 py-2 text-sm font-medium shadow-sm border border-zinc-200; }
+.btn-primary { @apply bg-black text-white hover:opacity-90; }
+.card { @apply rounded-2xl border border-zinc-200 overflow-hidden shadow-sm bg-white; }
+.nav-link { @apply text-sm font-medium text-zinc-700 hover:text-black; }
+.tagline { letter-spacing: .02em; font-weight: 500; }
